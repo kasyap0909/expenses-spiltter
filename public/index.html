@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Expense Splitter</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <h2>💸 Expense Splitter</h2>
+  <div class="container">
+    <form id="expenseForm">
+      <input type="text" id="desc" placeholder="Description" required>
+      <input type="number" id="amount" placeholder="Amount" required>
+      <input type="text" id="paidBy" placeholder="Paid By" required>
+      <input type="text" id="participants" placeholder="Participants (comma separated)" required>
+      <button type="submit">Add Expense</button>
+    </form>
+
+    <h3>Expenses</h3>
+    <ul id="expenseList"></ul>
+
+    <h3>Summary</h3>
+    <div id="summary"></div>
+
+    <h3>Settlements</h3>
+    <ul id="settlements"></ul>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
